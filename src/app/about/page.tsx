@@ -98,9 +98,9 @@ export default function AboutPage() {
             transition={{ duration: 0.8, delay: 0.1 }}
             className="font-display text-5xl sm:text-7xl lg:text-8xl font-black leading-[0.95] tracking-tight mb-8 text-balance"
           >
-            We're not a store.
+            We&apos;re not a store.
             <br />
-            <span className="text-gradient">We're an experience.</span>
+            <span className="text-gradient">We&apos;re an experience.</span>
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
@@ -108,7 +108,7 @@ export default function AboutPage() {
             transition={{ duration: 0.8, delay: 0.25 }}
             className="text-lg sm:text-xl text-white/60 max-w-3xl mx-auto mb-12"
           >
-            NEXUS MALL is a curated destination where 200+ of the world's most interesting
+            NEXUS MALL is a curated destination where 200+ of the world&apos;s most interesting
             brands meet a 3D mall you can actually walk through. Discover. Build. Belong.
           </motion.p>
 
@@ -164,7 +164,7 @@ export default function AboutPage() {
                 a concierge that knows your taste, and a curation that treats brands like art.
               </p>
               <p>
-                Two million members and 47 cities later, we're just getting started.
+                Two million members and 47 cities later, we&apos;re just getting started.
               </p>
             </motion.div>
           </div>

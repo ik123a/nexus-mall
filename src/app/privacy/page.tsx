@@ -194,7 +194,7 @@ export default function PrivacyPage() {
             transition={{ delay: 0.2 }}
             className="text-lg text-white/60 max-w-2xl mx-auto"
           >
-            Your data. Your control. We're transparent about every byte we collect and why.
+            Your data. Your control. We&apos;re transparent about every byte we collect and why.
           </motion.p>
         </div>
       </section>

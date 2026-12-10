@@ -22,7 +22,7 @@ function ProductNotFound() {
     <main className="pt-16 pb-20 flex items-center justify-center min-h-[60vh]">
       <div className="text-center">
         <h1 className="text-4xl font-bold mb-4">Product Not Found</h1>
-        <p className="text-white/50">The product you're looking for doesn't exist.</p>
+        <p className="text-white/50">The product you&apos;re looking for doesn&apos;t exist.</p>
       </div>
     </main>
   );

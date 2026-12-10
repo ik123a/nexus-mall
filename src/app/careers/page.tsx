@@ -116,7 +116,7 @@ export default function CareersPage() {
             transition={{ duration: 0.8, delay: 0.25 }}
             className="text-lg sm:text-xl text-white/60 max-w-3xl mx-auto mb-12"
           >
-            We're a small, elite team redefining commerce. 3D malls, AI concierges, brands as art.
+            We&apos;re a small, elite team redefining commerce. 3D malls, AI concierges, brands as art.
             If that sounds like your kind of problem, we should talk.
           </motion.p>
         </div>
@@ -196,7 +196,7 @@ export default function CareersPage() {
               </h2>
             </div>
             <p className="text-white/50 max-w-md">
-              Don't see your role? We're always looking for exceptional people. Email us at careers@nexusmall.com
+              Don&apos;t see your role? We&apos;re always looking for exceptional people. Email us at careers@nexusmall.com
             </p>
           </div>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">

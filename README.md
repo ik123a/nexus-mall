@@ -73,7 +73,7 @@ git clone https://github.com/ik123a/nexus-mall.git
 cd nexus-mall
 
 # Install dependencies
-npm install
+npm ci
 
 # Start development server
 npm run dev
@@ -84,13 +84,21 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 ### Available Scripts
 
 ```bash
-npm run dev       # Start dev server with Turbopack
+npm run dev       # Start local development server
 npm run build     # Production build
 npm run start     # Start production server
-npm run lint      # Run ESLint
+npm run lint      # Noninteractive ESLint checks
+npm run test:smoke # Smoke-test local routes (server running on localhost:3000)
 ```
 
 ---
+
+## Local smoke tests
+
+Build and start the app, then run `npm run test:smoke` from a second terminal.
+If the server uses a different port, set `NEXUS_TEST_URL` to its loopback URL.
+The check only loads common route HTML; it does not submit a checkout, use an
+account, or contact any deployed site.
 
 ## 📁 Project Structure
 

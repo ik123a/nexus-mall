@@ -52,7 +52,7 @@ export default function CartPage() {
                 <Gift className="w-10 h-10 text-white/50" />
               </div>
               <h2 className="text-2xl font-bold mb-2">Your cart is empty</h2>
-              <p className="text-white/50 mb-8">Looks like you haven't added anything yet.</p>
+              <p className="text-white/50 mb-8">Looks like you haven&apos;t added anything yet.</p>
               <Button asChild size="lg">
                 <Link href="/shop">Start Shopping</Link>
               </Button>

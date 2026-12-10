@@ -105,7 +105,7 @@ export default function SearchPage() {
             <div className="mt-12">
               <div className="flex items-center justify-between mb-6">
                 <h2 className="text-xl font-bold">
-                  {filteredProducts.length} results for "{query}"
+                  {filteredProducts.length} results for &quot;{query}&quot;
                 </h2>
               </div>
 

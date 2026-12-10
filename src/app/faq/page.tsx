@@ -212,7 +212,7 @@ export default function FAQPage() {
             transition={{ delay: 0.2 }}
             className="text-lg text-white/60 max-w-2xl mx-auto"
           >
-            Can't find what you're looking for? Our AI Concierge is available 24/7.
+            Can&apos;t find what you&apos;re looking for? Our AI Concierge is available 24/7.
           </motion.p>
         </div>
       </section>

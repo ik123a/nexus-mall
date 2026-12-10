@@ -277,7 +277,7 @@ export default function SellerPage() {
                           ))}
                         </div>
                       </div>
-                      <p className="font-medium mb-1">"{r.title}"</p>
+                      <p className="font-medium mb-1">&quot;{r.title}&quot;</p>
                       <p className="text-white/60 text-sm">{r.content}</p>
                     </CardContent>
                   </Card>
