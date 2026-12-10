@@ -106,7 +106,7 @@ export function VoiceSearch({ open, onOpenChange }: VoiceSearchProps) {
           </div>
 
           {recording && (
-            <p className="text-xs text-white/50 mb-4">"Quantum Lens..."</p>
+            <p className="text-xs text-white/50 mb-4">&quot;Quantum Lens...&quot;</p>
           )}
 
           <div className="flex gap-2 justify-center">

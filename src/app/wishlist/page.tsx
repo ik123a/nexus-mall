@@ -42,7 +42,7 @@ export default function WishlistPage() {
                 <Heart className="w-10 h-10 text-white/50" />
               </div>
               <h2 className="text-2xl font-bold mb-2">Your wishlist is empty</h2>
-              <p className="text-white/50 mb-8">Save items you love and we'll notify you on price drops.</p>
+              <p className="text-white/50 mb-8">Save items you love and we&apos;ll notify you on price drops.</p>
               <Button asChild size="lg">
                 <Link href="/shop">Start Shopping</Link>
               </Button>

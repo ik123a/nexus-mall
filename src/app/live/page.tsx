@@ -117,7 +117,7 @@ export default function LivePage() {
                   <Calendar className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="font-bold">Don't miss upcoming shows</h3>
+                  <h3 className="font-bold">Don&apos;t miss upcoming shows</h3>
                   <p className="text-sm text-white/50">Get notified 15 min before they start</p>
                 </div>
               </div>
